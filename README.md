@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/NEXA-BANNER.webp" alt="Nexa Code Studio — Tecnologia, Inteligência Artificial e Inovação." width="1600">
+</p>
+
 ## Hi there 👋
 
 <!--
